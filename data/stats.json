@@ -1,6 +1,6 @@
 {
  "username": "SimonLeo28",
- "synced": "2026-12-08",
+ "synced": "2026-12-09",
  "source": "api",
  "repos": 33,
  "followers": 2,
@@ -10,7 +10,11 @@
  "languages": [
   {
    "name": "JavaScript",
-   "count": 15
+   "count": 14
+  },
+  {
+   "name": "HTML",
+   "count": 5
   },
   {
    "name": "TypeScript",
@@ -18,10 +22,6 @@
   },
   {
    "name": "Python",
-   "count": 4
-  },
-  {
-   "name": "HTML",
    "count": 4
   },
   {
