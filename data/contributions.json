@@ -1,6 +1,6 @@
 {
  "username": "SimonLeo28",
- "synced": "2026-12-11",
+ "synced": "2026-12-12",
  "days": [
   {
    "date": "2025-12-07",
@@ -1849,14 +1849,19 @@
   },
   {
    "date": "2026-12-11",
+   "count": 2,
+   "level": 1
+  },
+  {
+   "date": "2026-12-12",
    "count": 1,
    "level": 1
   }
  ],
  "stats": {
-  "total": 281,
-  "active_days": 94,
-  "current_streak": 4,
+  "total": 283,
+  "active_days": 95,
+  "current_streak": 5,
   "longest_streak": 69,
   "best_day": {
    "date": "2026-12-09",
